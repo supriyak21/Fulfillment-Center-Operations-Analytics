@@ -17,8 +17,8 @@ S3 (raw CSVs) → Athena views (clean + KPI logic) → SPICE (daily 6 AM ET refr
 - **Dashboard:** Executive Overview (KPIs with week-over-week change, site trend, region drill-down, carrier table) and Site Detail (daily trends, late shipment list), with site and carrier filters.
 - **Operations:** daily SPICE refresh before stakeholders log in, refresh failure emails, and an alert when on-time drops below 85%.
 
-![Executive Overview](executive_overview.png)
-![Site Detail](site_details.png)
+![Executive Overview](Dashboard_screenshot/executive_overview.png)
+![Site Detail](Dashboard_screenshot/site_details.png)
 
 ## Key Findings
 - In-house fleet delivered 90.6% on time versus 67.0% for USPS, a 24-point carrier gap.
