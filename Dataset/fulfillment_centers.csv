@@ -1,0 +1,6 @@
+fc_id,city,state,region,timezone,go_live_date
+SEA1,Kent,WA,West,America/Los_Angeles,2019-03-01
+PHL1,Philadelphia,PA,East,America/New_York,2020-06-15
+DAL1,Dallas,TX,South,America/Chicago,2018-09-01
+ATL1,Atlanta,GA,South,America/New_York,2021-04-10
+PHX1,Phoenix,AZ,West,America/Phoenix,2022-08-01
